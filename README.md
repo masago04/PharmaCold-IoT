@@ -43,7 +43,7 @@ El escenario completo contempla cuatro cámaras frigoríficas y seis vehículos 
        width="800">
 </p>
 
-## Prueba de concepto
+## Simulación
 
 Para evaluar el comportamiento de la arquitectura propuesta se simulan dos recintos frigoríficos:
 
@@ -52,7 +52,7 @@ Para evaluar el comportamiento de la arquitectura propuesta se simulan dos recin
 
 Cada recinto incorpora sensores virtuales de temperatura, humedad y apertura de puertas, un controlador frigorífico y una pasarela Edge.
 
-La aplicación dispone de dos modalidades defuncionamiento:
+La aplicación dispone de dos modalidades de funcionamiento:
 
 | Modalidad | Descripción |
 |---|---|

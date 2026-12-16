@@ -1,0 +1,17 @@
+escenario,estrategia,recinto,temperatura_max,fuera_rango_s,compresor_activo_s,fallo_deteccion_s,registros_generados,registros_centrales,registros_sin_conexion,registros_recuperados,mensajes_telemetry,bytes_telemetry,mensajes_history,bytes_history,mensajes_alert,bytes_alert,mensajes_total,bytes_total
+normal,periodica,camara,5.53,0,1240,,360,360,0,0,360,72296,4,72772,0,0,364,145068
+normal,periodica,vehiculo,5.53,0,1350,,360,360,0,0,360,72281,4,72757,0,0,364,145038
+normal,adaptativa,camara,5.53,0,1240,,360,360,0,0,60,12053,4,72772,0,0,64,84825
+normal,adaptativa,vehiculo,5.53,0,1350,,360,360,0,0,60,12050,4,72757,0,0,64,84807
+puerta,periodica,camara,9.67,410,1940,,360,360,0,0,360,72326,4,72802,3,670,367,145798
+puerta,periodica,vehiculo,5.53,0,1350,,360,360,0,0,360,72281,4,72757,0,0,364,145038
+puerta,adaptativa,camara,9.67,410,1940,,360,360,0,0,126,25324,4,72802,3,670,133,98796
+puerta,adaptativa,vehiculo,5.53,0,1350,,360,360,0,0,60,12050,4,72757,0,0,64,84807
+fallo,periodica,camara,5.53,0,1240,,360,360,0,0,360,72296,4,72772,0,0,364,145068
+fallo,periodica,vehiculo,10.91,1350,2890,450,360,360,0,0,360,72660,4,73136,2,453,366,146249
+fallo,adaptativa,camara,5.53,0,1240,,360,360,0,0,60,12053,4,72772,0,0,64,84825
+fallo,adaptativa,vehiculo,10.91,1350,2890,450,360,360,0,0,224,45477,4,73136,2,453,230,119066
+conexion,periodica,camara,5.53,0,1240,,360,360,0,0,360,72296,4,72772,0,0,364,145068
+conexion,periodica,vehiculo,5.53,0,1350,,360,360,90,90,270,54232,5,72787,0,0,275,127019
+conexion,adaptativa,camara,5.53,0,1240,,360,360,0,0,60,12053,4,72772,0,0,64,84825
+conexion,adaptativa,vehiculo,5.53,0,1350,,360,360,90,90,45,9041,5,72787,0,0,50,81828
